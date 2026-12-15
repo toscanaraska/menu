@@ -103,6 +103,48 @@ export const INITIAL_DATA: MenuState = {
 
     // SENDVIČI I PREDJELA
     {
+      id: 'bgs1', categoryId: 'cat_sendvici',
+      name: { sr: 'Buongiorno - Njeguški pršut', en: 'Buongiorno - Njegusi Prosciutto' },
+      description: { sr: 'Poseban način pripreme lepinje, njeguški pršut, Gauda sir, Cheddar sir, rukola, zelena salata, kiseli krastavac, cherry paradajz, Pesto sos, origano.', en: 'Special bun preparation, Njegusi prosciutto, Gouda, Cheddar, arugula, lettuce, pickled cucumber, cherry tomato, pesto sauce, oregano.' },
+      price: 580, currency: 'RSD', isAvailable: true
+    },
+    {
+      id: 'bgs2', categoryId: 'cat_sendvici',
+      name: { sr: 'Buongiorno - Svinjska pršuta', en: 'Buongiorno - Pork Prosciutto' },
+      description: { sr: 'Poseban način pripreme lepinje, svinjska pršuta, Gauda sir, Cheddar sir, rukola, zelena salata, kiseli krastavac, cherry paradajz, Pesto sos, origano.', en: 'Special bun preparation, pork prosciutto, Gouda, Cheddar, arugula, lettuce, pickled cucumber, cherry tomato, pesto sauce, oregano.' },
+      price: 570, currency: 'RSD', isAvailable: true
+    },
+    {
+      id: 'bgs3', categoryId: 'cat_sendvici',
+      name: { sr: 'Buongiorno - Goveđa pršuta', en: 'Buongiorno - Beef Prosciutto' },
+      description: { sr: 'Poseban način pripreme lepinje, goveđa pršuta, Gauda sir, Cheddar sir, rukola, zelena salata, kiseli krastavac, cherry paradajz, Pesto sos, origano.', en: 'Special bun preparation, beef prosciutto, Gouda, Cheddar, arugula, lettuce, pickled cucumber, cherry tomato, pesto sauce, oregano.' },
+      price: 610, currency: 'RSD', isAvailable: true
+    },
+    {
+      id: 'bgs4', categoryId: 'cat_sendvici',
+      name: { sr: 'Buongiorno - Šunka', en: 'Buongiorno - Ham' },
+      description: { sr: 'Poseban način pripreme lepinje, šunka, Gauda sir, Cheddar sir, rukola, zelena salata, kiseli krastavac, cherry paradajz, Pesto sos, origano.', en: 'Special bun preparation, ham, Gouda, Cheddar, arugula, lettuce, pickled cucumber, cherry tomato, pesto sauce, oregano.' },
+      price: 530, currency: 'RSD', isAvailable: true
+    },
+    {
+      id: 'bgs5', categoryId: 'cat_sendvici',
+      name: { sr: 'Buongiorno - Kulen', en: 'Buongiorno - Kulen' },
+      description: { sr: 'Poseban način pripreme lepinje, kulen, Gauda sir, Cheddar sir, rukola, zelena salata, kiseli krastavac, cherry paradajz, Pesto sos, origano.', en: 'Special bun preparation, kulen sausage, Gouda, Cheddar, arugula, lettuce, pickled cucumber, cherry tomato, pesto sauce, oregano.' },
+      price: 550, currency: 'RSD', isAvailable: true
+    },
+    {
+      id: 'bgs6', categoryId: 'cat_sendvici',
+      name: { sr: 'Buongiorno - Mortadela', en: 'Buongiorno - Mortadella' },
+      description: { sr: 'Poseban način pripreme lepinje, mortadela, Gauda sir, Cheddar sir, rukola, zelena salata, kiseli krastavac, cherry paradajz, Pesto sos, origano.', en: 'Special bun preparation, mortadella, Gouda, Cheddar, arugula, lettuce, pickled cucumber, cherry tomato, pesto sauce, oregano.' },
+      price: 560, currency: 'RSD', isAvailable: true
+    },
+    {
+      id: 'bgs7', categoryId: 'cat_sendvici',
+      name: { sr: 'Buongiorno - Tunjevina (komadi)', en: 'Buongiorno - Tuna (chunks)' },
+      description: { sr: 'Poseban način pripreme lepinje, tunjevina u komadima, Gauda sir, Cheddar sir, rukola, zelena salata, kiseli krastavac, cherry paradajz, Pesto sos, origano.', en: 'Special bun preparation, tuna chunks, Gouda, Cheddar, arugula, lettuce, pickled cucumber, cherry tomato, pesto sauce, oregano.' },
+      price: 580, currency: 'RSD', isAvailable: true
+    },
+    {
       id: 's1', categoryId: 'cat_sendvici',
       name: { sr: 'Toscana Daska (Meze 350g)', en: 'Toscana Board (Appetizer 350g)' },
       description: { sr: 'Goveđa pršuta, svinjska pršuta, kulen, gauda, dimljeni sir, gorgonzola, masline, suvo voće.', en: 'Beef prosciutto, pork prosciutto, spicy salami, gouda, smoked cheese, gorgonzola, olives, dried fruits.' },
